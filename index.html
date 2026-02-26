@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Constructor de Héroes Épicos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>⚔️ Constructor de Héroes Épicos</h1>
+</header>
+
+<section>
+<h2> Crear Héroe</h2>
+
+<form id="formHeroe">
+  <input type="text" id="nombre" placeholder="Nombre" required>  <!--requiere poner nombre-->
+
+  <select id="tipo">                              <!-- el tipo de "heroe" que va a celeccionar-->
+
+    <option value="guerrero">guerrero</option>
+
+    <option value="mago">mago</option>
+
+    <option value="<arquero>">arquero</option>
+
+    <option value="Asesino">Asesino</option>
+  </select>
+
+  <input type="number" id="nivel" placeholder="Nivel" min="1" value="1" required>   <!--el nivel de cada heroe es necesario para crearlo-->
+
+  <input type="text" id="habilidades" placeholder="Habilidades (separadas por coma)">    <!-- agregar habilidades que quieras para cada heroe-->
+
+  <button type="submit">Crear Héroe</button>
+</form>
+</section>
+
+<section>
+<h2> Lista de Héroes</h2>
+<div id="listaHeroes"></div>
+</section>
+
+<section>
+<h2> Pokémon desde API</h2>
+<div id="apiPersonajes"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
+
